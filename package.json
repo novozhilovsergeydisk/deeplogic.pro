@@ -1,0 +1,16 @@
+{
+  "name": "devagency-website",
+  "version": "1.0.0",
+  "description": "Website for a freelance web development and IT infrastructure agency",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["web-development", "freelance", "agency", "website"],
+  "author": "DevAgency",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

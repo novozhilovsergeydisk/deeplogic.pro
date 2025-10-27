@@ -1,0 +1,23 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F3F4F6"/>
+  <!-- Server rack -->
+  <rect x="100" y="50" width="200" height="220" fill="#374151" rx="8"/>
+  <!-- Server units -->
+  <rect x="120" y="70" width="160" height="35" fill="#1F2937" rx="4"/>
+  <rect x="120" y="115" width="160" height="35" fill="#1F2937" rx="4"/>
+  <rect x="120" y="160" width="160" height="35" fill="#1F2937" rx="4"/>
+  <rect x="120" y="205" width="160" height="35" fill="#1F2937" rx="4"/>
+  <!-- LED indicators -->
+  <circle cx="290" cy="87" r="3" fill="#10B981"/>
+  <circle cx="290" cy="132" r="3" fill="#10B981"/>
+  <circle cx="290" cy="177" r="3" fill="#10B981"/>
+  <circle cx="290" cy="222" r="3" fill="#F59E0B"/>
+  <!-- Network cables -->
+  <path d="M80 100 Q60 100 60 120" stroke="#6B7280" stroke-width="3" fill="none"/>
+  <path d="M80 145 Q60 145 60 165" stroke="#6B7280" stroke-width="3" fill="none"/>
+  <path d="M80 190 Q60 190 60 210" stroke="#6B7280" stroke-width="3" fill="none"/>
+  <path d="M80 235 Q60 235 60 255" stroke="#6B7280" stroke-width="3" fill="none"/>
+  <!-- Linux logo -->
+  <circle cx="200" cy="87" r="8" fill="#FCC624"/>
+  <path d="M192 87 Q200 79 208 87 Q200 95 192 87" fill="#000000"/>
+</svg>
